@@ -1,0 +1,98 @@
+/* =====================================================
+   AERIE — Notes (index and articles)
+   ===================================================== */
+.notes {
+    max-width: 1048px;
+    margin: 0 auto;
+    padding: 168px 24px var(--gap);
+}
+.notes a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+
+/* ---- Index ---- */
+.notes-intro { max-width: 760px; margin-bottom: 88px; }
+.notes-intro h1 {
+    font-size: clamp(34px, 5.4vw, 56px);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    margin-bottom: 24px;
+}
+.notes-intro p { font-size: 18px; max-width: 62ch; }
+.notes-intro .notes-promise { font-size: 15.5px; margin-top: 16px; }
+.notes-promise a, .note-body a, .note-sources a, .note-correct a, .note-next a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.notes-topic {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 24px 56px;
+    padding: 40px 0;
+    border-top: 1px solid var(--border-2);
+}
+.notes-topic h2 { font-size: 22px; margin-bottom: 10px; }
+.notes-topic > div p, .notes-empty { font-size: 15px; }
+.note-row { display: block; padding: 24px 0; border-bottom: 1px solid var(--border); }
+li:first-child > .note-row { padding-top: 0; }
+li:last-child > .note-row { border-bottom: 0; padding-bottom: 0; }
+.note-row h3 { font-size: 21px; line-height: 1.3; transition: color var(--ease-fast); }
+.note-row:hover h3 { color: var(--accent); }
+.note-row p { margin: 8px 0 10px; max-width: 62ch; }
+.note-meta { font-size: 14px; color: var(--text-2); }
+.note-draft {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+    padding: 2px 8px;
+    border-radius: 6px;
+    vertical-align: middle;
+    background: var(--bg-3);
+    color: var(--text-2);
+}
+
+/* ---- Article ---- */
+.note { max-width: 700px; margin: 0 auto; }
+.note-back { display: inline-block; padding: 10px 0; margin-bottom: 18px; font-size: 15px; color: var(--text-2); }
+.note-back:hover { color: var(--accent); }
+.note h1 { font-size: clamp(32px, 5vw, 48px); letter-spacing: -0.035em; text-wrap: balance; }
+.note-summary { font-size: 20px; line-height: 1.55; margin: 22px 0 18px; }
+.note-body { margin: 44px 0 56px; font-size: 17.5px; line-height: 1.75; overflow-wrap: break-word; }
+.note-body > * + * { margin-top: 1.2em; }
+.note-body p, .note-body li { color: var(--text); line-height: inherit; }
+.note-body h2 { font-size: 27px; line-height: 1.25; margin-top: 1.9em; }
+.note-body h3 { font-size: 20px; line-height: 1.35; margin-top: 1.7em; }
+.note-body ul, .note-box ul, .note-sources ul { list-style: disc; padding-left: 1.3em; }
+.note-body ol { padding-left: 1.4em; }
+.note-body li + li, .note-box li + li, .note-sources li + li { margin-top: 0.5em; }
+.note-body img { display: block; max-width: 100%; height: auto; border-radius: var(--r); }
+.note-body blockquote { padding: 4px 0 4px 22px; border-left: 1px solid var(--border-2); }
+.note-body code { font-family: var(--font-mono); font-size: 0.86em; background: var(--bg-3); padding: 2px 6px; border-radius: 6px; }
+.note-body pre { overflow-x: auto; padding: 20px; border-radius: var(--r); background: var(--bg-3); line-height: 1.6; }
+.note-body pre code { padding: 0; background: none; }
+.note-body table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.note-body th, .note-body td { text-align: left; padding: 10px 32px 10px 0; border-bottom: 1px solid var(--border-2); }
+
+.note-box { background: var(--bg-3); border-radius: var(--r-lg); padding: 30px 32px; }
+.note-box h2, .note-sources h2 { font-size: 19px; margin-bottom: 14px; }
+.note-sources { margin-top: 44px; }
+.note-correct, .note-next { margin-top: 24px; }
+.note-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-2);
+}
+
+@media (max-width: 768px) {
+    .notes { padding-top: 128px; }
+    .notes-intro { margin-bottom: 56px; }
+    .notes-topic { grid-template-columns: 1fr; }
+    .note-body { font-size: 17px; }
+    .note-box { padding: 24px; }
+    .note-cta { flex-direction: column; align-items: flex-start; }
+}

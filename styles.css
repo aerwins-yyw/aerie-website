@@ -388,6 +388,7 @@ ul { list-style: none; }
 }
 
 .nav__link {
+    white-space: nowrap;
     padding: 9px 16px;
     border-radius: 980px;
     font-size: 14.5px;
@@ -539,7 +540,7 @@ ul { list-style: none; }
 }
 
 /* Mobile nav */
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     .nav__container { border-radius: 20px; padding: 0 8px 0 20px; }
 
     .nav__links {

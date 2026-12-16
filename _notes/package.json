@@ -1,0 +1,14 @@
+{
+  "name": "aerie-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node notes.mjs preview",
+    "build": "node notes.mjs build",
+    "share": "node notes.mjs share"
+  },
+  "dependencies": {
+    "marked": "^18.4.1",
+    "yaml": "^2.9.1"
+  }
+}

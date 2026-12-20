@@ -174,7 +174,6 @@ function indexPage(notes) {
             ${mine.length ? `<ul>\n${mine.map(row).join('\n')}\n            </ul>` : '<p class="notes-empty">First note coming soon</p>'}
         </section>`;
     };
-    const principle = ([num, title, text]) => `        <li><span class="notes-principles__num">${num}</span><h3>${title}</h3><p>${text}</p></li>`;
     return page({
         up: '', title: 'Aerie Learning Hub: data science, machine learning and agentic AI in plain language', url: `${HUB}/`,
         description: 'Plain-language notes on data science, machine learning and agentic AI systems, for curious people without a technical degree.',
@@ -184,13 +183,6 @@ function indexPage(notes) {
         <h1>Aerie Learning <span class="text-flare">Hub</span></h1>
         <p class="section-subtitle">Data science, machine learning and agentic AI, explained in plain language. The study notes behind the systems Aerie builds for clients.</p>
     </header>
-    <ul class="notes-principles">
-${[
-    ['01', 'One question per note', 'Answered in plain words, for readers without a technical degree.'],
-    ['02', 'A worked example', 'Every idea is shown on a real case, not only defined.'],
-    ['03', 'Sources and corrections', 'Each note cites its sources. Mistakes are fixed and dated.'],
-].map(principle).join('\n')}
-    </ul>
     <div class="notes-tracks">
 ${Object.entries(TOPICS).map(group).join('\n')}
     </div>

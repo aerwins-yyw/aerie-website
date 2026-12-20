@@ -23,28 +23,6 @@
     text-underline-offset: 3px;
 }
 
-/* Three promises, one row */
-.notes-principles {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 56px;
-}
-.notes-principles li { padding: 28px 28px 30px; }
-.notes-principles li + li { border-left: 1px solid var(--border); }
-.notes-principles__num {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    color: var(--brand-mix);
-    margin-bottom: 12px;
-}
-.notes-principles h3 { font-size: 16.5px; letter-spacing: -0.01em; margin-bottom: 8px; }
-.notes-principles p { font-size: 14.5px; line-height: 1.6; }
-
 /* Topic cards */
 .notes-tracks {
     display: grid;
@@ -332,9 +310,7 @@ li:last-child > .note-row { border-bottom: 0; padding-bottom: 0; }
 
 @media (max-width: 768px) {
     .notes { padding-top: 128px; }
-    .notes-principles, .notes-tracks { grid-template-columns: 1fr; }
-    .notes-principles li { padding: 22px 4px; }
-    .notes-principles li + li { border-left: 0; border-top: 1px solid var(--border); }
+    .notes-tracks { grid-template-columns: 1fr; }
     .notes-track { padding: 28px 24px; }
     .docs { padding-left: 20px; padding-right: 20px; }
     .note-summary { font-size: 17.5px; }

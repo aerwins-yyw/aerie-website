@@ -5,6 +5,7 @@
   "scripts": {
     "preview": "node notes.mjs preview",
     "build": "node notes.mjs build",
+    "publish": "node notes.mjs publish",
     "share": "node notes.mjs share"
   },
   "dependencies": {

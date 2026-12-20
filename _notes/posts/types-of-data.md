@@ -57,6 +57,9 @@ Five customers rate the bakery: 5, 5, 5, 5 and 1 stars. The average is 4.2.
 
 But is the gap between 1 and 2 stars the same as the gap between 4 and 5? Nobody knows. Ratings are ordinal, so the average treats them as more precise than they are. The middle value (the median) is 5, and the honest summary is "four people loved it, one person had a bad time". That leads to a far more useful question: what happened to that one customer?
 
+> [!TIP] Rule of thumb
+> For ratings and other rankings, report the middle value and how the answers are spread. An average alone can hide what is going on.
+
 ## Where it goes wrong
 
 - **Numbers that are not quantities.** Postcodes, phone numbers and product codes are stored as digits, yet an "average postcode" means nothing. They are nominal.

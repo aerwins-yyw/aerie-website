@@ -17,8 +17,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../styles.css">
-    <link rel="stylesheet" href="../../notes.css">
+    <link rel="stylesheet" href="../../styles.css?v=935a7dfe">
+    <link rel="stylesheet" href="../../notes.css?v=b40da33e">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How does data analysis work, step by step?","description":"Analysis is a loop with six steps: ask a clear question, collect data, clean it, explore it, analyse it, then share the answer so someone can act. Most of the effort goes into the steps before the analysis.","datePublished":"2026-12-20","dateModified":"2026-12-20","url":"https://aerieintelligence.com/notes/data-analytics-process/","image":"https://aerieintelligence.com/notes/data-analytics-process/cover.png","author":{"@type":"Person","name":"Erwin"},"publisher":{"@type":"Organization","name":"Aerie","url":"https://aerieintelligence.com"}}</script>
 </head>
 <body>
@@ -83,16 +83,29 @@
     </div>
 </nav>
 
-<main class="notes" lang="en">
-    <article class="note">
-        <a class="note-back" href="../">All notes</a>
-        <h1>How does data analysis work, step by step?</h1>
-        <p class="note-summary">Analysis is a loop with six steps: ask a clear question, collect data, clean it, explore it, analyse it, then share the answer so someone can act. Most of the effort goes into the steps before the analysis.</p>
-        <p class="note-meta">By Erwin at Aerie, 20 December 2026. 3 min read.</p>
-        <div class="note-body">
+<div class="docs">
+    <nav class="docs-side" aria-label="Learning Hub notes">
+        <details class="docs-nav" open>
+            <summary>All notes</summary>
+            <div class="docs-nav__inner">
+                <a class="docs-nav__home" href="../">Learning Hub home</a>
+                <p class="docs-nav__group">Data science and machine learning</p>
+                <ul><li><a href="../types-of-data/">What kinds of data are there?</a></li><li><a href="../data-analytics-process/" aria-current="page">How does data analysis work, step by step?</a></li><li><a href="../types-of-machine-learning/">What are the main types of machine learning?</a></li></ul>
+                <p class="docs-nav__group">Agentic AI systems</p>
+                <ul><li class="docs-nav__soon">First note coming soon</li></ul>
+            </div>
+        </details>
+    </nav>
+    <main class="docs-main" lang="en">
+        <article class="note">
+            <p class="docs-eyebrow">Data science and machine learning</p>
+            <h1>How does data analysis work, step by step?</h1>
+            <p class="note-summary">Analysis is a loop with six steps: ask a clear question, collect data, clean it, explore it, analyse it, then share the answer so someone can act. Most of the effort goes into the steps before the analysis.</p>
+            <p class="note-meta">By Erwin at Aerie, 20 December 2026. 3 min read.</p>
+            <div class="note-body">
 <p>A café owner notices that March sales were lower than February. They open the spreadsheet, make a chart and see the line going down. Now what?</p>
 <p>A chart is not an answer. Getting from &quot;sales went down&quot; to &quot;here is what to do&quot; follows a sequence that analysts use again and again.</p>
-<h2>The six steps</h2>
+<h2 id="the-six-steps">The six steps</h2>
 <ol>
 <li><strong>Ask.</strong> Turn a worry into a question that a decision depends on. &quot;Why did March sales drop, and should we change anything for April?&quot;</li>
 <li><strong>Collect.</strong> Find the data that could answer it: the till records, the opening hours, the menu changes, the weather, the calendar.</li>
@@ -102,10 +115,10 @@
 <li><strong>Share.</strong> Explain the answer so the owner can act on it: one clear finding, the evidence, and a recommendation.</li>
 </ol>
 <p>Acting on the answer is the point of all this, and it usually raises the next question. That is why the process is drawn as a loop, not a line.</p>
-<p>You will see versions of this with different names. Google&#39;s analytics course uses <em>ask, prepare, process, analyse, share, act</em>. The industry standard CRISP-DM uses <em>business understanding, data understanding, data preparation, modelling, evaluation, deployment</em>. They describe the same journey.</p>
-<h2>A worked example</h2>
+<div class="callout callout--note" role="note"><p class="callout__title">Same journey, different names</p><p>Google&#39;s analytics course calls the steps <em>ask, prepare, process, analyse, share, act</em>. The industry standard CRISP-DM calls them <em>business understanding, data understanding, data preparation, modelling, evaluation, deployment</em>. They describe the same journey.</p></div>
+<h2 id="a-worked-example">A worked example</h2>
 <p>Exploring the café&#39;s March data shows that orders fell 15%, but not evenly:</p>
-<table>
+<div class="note-table"><table>
 <thead>
 <tr>
 <th></th>
@@ -132,10 +145,10 @@
 <td><strong>670 orders</strong></td>
 <td><strong>down 15%</strong></td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <p>So the drop is concentrated in weekend afternoons. The calendar then shows that in March, a road near the café was closed on weekends for construction. The question has moved from &quot;why are sales down?&quot; to &quot;how do weekend customers reach us during the closure?&quot; That is something the owner can act on.</p>
 <p>Notice that the answer came from <strong>exploring and asking why</strong>, not from a complicated model.</p>
-<h2>Four kinds of question</h2>
+<h2 id="four-kinds-of-question">Four kinds of question</h2>
 <p>Analysts often group questions by how far they reach:</p>
 <ul>
 <li><strong>Descriptive</strong>: what happened? <em>Orders fell 15% in March.</em></li>
@@ -144,36 +157,41 @@
 <li><strong>Prescriptive</strong>: what should we do? <em>Run a weekend delivery offer until then.</em></li>
 </ul>
 <p>Each step is harder than the one before and needs more care with the evidence.</p>
-<h2>Where it goes wrong</h2>
+<h2 id="where-it-goes-wrong">Where it goes wrong</h2>
 <ul>
 <li><strong>Skipping the question.</strong> &quot;Let&#39;s see what the data says&quot; tends to produce many charts and no decision.</li>
 <li><strong>Trusting raw data.</strong> A single duplicated import can double a month&#39;s sales. Cleaning catches it.</li>
 <li><strong>Confusing correlation with cause.</strong> The road closure is a strong explanation, but it should be checked, for example against another branch with no closure.</li>
 <li><strong>Ending at the chart.</strong> If nobody changes anything, the analysis did not finish.</li>
 </ul>
-<h2>Questions to explore next</h2>
+<h2 id="questions-to-explore-next">Questions to explore next</h2>
 <ul>
 <li>How do you tell whether a 15% drop is meaningful, and not just a normal bad month?</li>
 <li>When is a simple breakdown enough, and when do you actually need machine learning?</li>
 </ul>
 
-        </div>
-        <section class="note-box">
-            <h2>Worth remembering</h2>
-            <ul><li>The six steps: ask, collect, clean, explore, analyse, share. Acting on the answer usually raises the next question.</li><li>A vague question produces a vague answer. &quot;Why did weekend sales drop in March?&quot; beats &quot;look at our sales&quot;.</li><li>Cleaning is not a chore before the real work. It is where you learn what the data actually measures.</li><li>Analysis answers four kinds of question. What happened, why it happened, what will happen, and what we should do.</li></ul>
-        </section>
-        <section class="note-sources">
-            <h2>Sources</h2>
-            <ul><li><a href="https://www.coursera.org/professional-certificates/google-data-analytics">Google Data Analytics Professional Certificate (the ask, prepare, process, analyse, share, act framework)</a></li><li><a href="https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining">CRISP-DM, the cross-industry standard process for data mining (Wikipedia overview)</a></li></ul>
-        </section>
-        <p class="note-correct">Spotted a mistake? <a href="mailto:support@aerieintelligence.com?subject=Correction%3A%20How%20does%20data%20analysis%20work%2C%20step%20by%20step%3F">Tell us</a> and we will fix it.</p>
-        <p class="note-next">Read next: <a href="../types-of-machine-learning/">What are the main types of machine learning?</a></p>
-        <aside class="note-cta">
-            <p>Aerie builds data and AI systems for individuals and businesses.</p>
-            <a href="../../index.html#contact" class="btn btn--primary">Start a Project</a>
-        </aside>
-    </article>
-</main>
+            </div>
+            <section class="note-box" aria-labelledby="worth-remembering">
+                <h2 id="worth-remembering">Worth remembering</h2>
+                <ul><li>The six steps: ask, collect, clean, explore, analyse, share. Acting on the answer usually raises the next question.</li><li>A vague question produces a vague answer. &quot;Why did weekend sales drop in March?&quot; beats &quot;look at our sales&quot;.</li><li>Cleaning is not a chore before the real work. It is where you learn what the data actually measures.</li><li>Analysis answers four kinds of question. What happened, why it happened, what will happen, and what we should do.</li></ul>
+            </section>
+            <section class="note-sources" aria-labelledby="sources">
+                <h2 id="sources">Sources</h2>
+                <ul><li><a href="https://www.coursera.org/professional-certificates/google-data-analytics">Google Data Analytics Professional Certificate (the ask, prepare, process, analyse, share, act framework)</a></li><li><a href="https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining">CRISP-DM, the cross-industry standard process for data mining (Wikipedia overview)</a></li></ul>
+            </section>
+            <p class="note-correct">Spotted a mistake? <a href="mailto:support@aerieintelligence.com?subject=Correction%3A%20How%20does%20data%20analysis%20work%2C%20step%20by%20step%3F">Tell us</a> and we will fix it.</p>
+            <nav class="docs-pager" aria-label="Previous and next note"><a class="docs-pager__link docs-pager__link--prev" href="../types-of-data/"><span>Previous</span>What kinds of data are there?</a><a class="docs-pager__link docs-pager__link--next" href="../types-of-machine-learning/"><span>Next</span>What are the main types of machine learning?</a></nav>
+            <aside class="note-cta">
+                <p>Aerie builds data and AI systems for individuals and businesses.</p>
+                <a href="../../index.html#contact" class="btn btn--primary">Start a Project</a>
+            </aside>
+        </article>
+    </main>
+    <aside class="docs-toc" aria-labelledby="toc-title">
+        <p class="docs-toc__title" id="toc-title">On this page</p>
+        <ul><li><a href="#the-six-steps">The six steps</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#four-kinds-of-question">Four kinds of question</a></li><li><a href="#where-it-goes-wrong">Where it goes wrong</a></li><li><a href="#questions-to-explore-next">Questions to explore next</a></li><li><a href="#worth-remembering">Worth remembering</a></li><li><a href="#sources">Sources</a></li></ul>
+    </aside>
+</div>
 
 <footer class="footer">
     <div class="container">
@@ -214,7 +232,8 @@
     </div>
 </footer>
 
-<script src="../../i18n.js"></script>
-<script src="../../script.js"></script>
+<script src="../../i18n.js?v=97a3a9fe"></script>
+<script src="../../script.js?v=a514800f"></script>
+<script src="../../notes.js?v=cfca4847"></script>
 </body>
 </html>

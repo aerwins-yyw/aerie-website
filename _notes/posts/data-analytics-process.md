@@ -39,7 +39,8 @@ A chart is not an answer. Getting from "sales went down" to "here is what to do"
 
 Acting on the answer is the point of all this, and it usually raises the next question. That is why the process is drawn as a loop, not a line.
 
-You will see versions of this with different names. Google's analytics course uses *ask, prepare, process, analyse, share, act*. The industry standard CRISP-DM uses *business understanding, data understanding, data preparation, modelling, evaluation, deployment*. They describe the same journey.
+> [!NOTE] Same journey, different names
+> Google's analytics course calls the steps *ask, prepare, process, analyse, share, act*. The industry standard CRISP-DM calls them *business understanding, data understanding, data preparation, modelling, evaluation, deployment*. They describe the same journey.
 
 ## A worked example
 

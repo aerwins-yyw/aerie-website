@@ -34,6 +34,9 @@ The other way is to show the computer thousands of emails that people have alrea
 
 The main types of machine learning differ in one thing: **what comes with the examples**.
 
+> [!TIP] A quick way to tell them apart
+> Each example comes with the right answer: supervised. No answers at all: unsupervised. The computer acts and gets rewards: reinforcement.
+
 ## Supervised learning: examples with answers
 
 Every example comes with the right answer, called a **label**. The model learns to connect inputs to answers, then applies that to new cases.

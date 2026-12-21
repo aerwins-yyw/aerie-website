@@ -2,7 +2,7 @@
 title: Workflow or agent? How AI systems are put together
 summary: "An AI system is either a workflow, where the steps are fixed in code, or an agent, where the model decides its own next step. Start with the simplest version that works, and add steps or freedom only when they clearly help."
 date: 2026-12-21
-order: 1
+order: 2
 topic: agentic-ai
 takeaways:
   - "In a workflow, a person fixes the steps in code. In an agent, the model chooses its next step, uses a tool, looks at the result and repeats."

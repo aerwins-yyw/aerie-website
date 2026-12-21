@@ -389,6 +389,8 @@ function publish() {
     git('add', '-A');
     if (!git('status', '--porcelain').trim()) return console.log('Nothing changed; the hub is already up to date.');
     git('commit', '-m', 'Update notes');
+    // GitHub sometimes commits to the hub repo itself (for example when the domain is re-saved), so catch up first.
+    git('pull', '--rebase', '-X', 'theirs');
     git('push');
     console.log(`Pushed. ${HUB}/ updates in about a minute.`);
 }
